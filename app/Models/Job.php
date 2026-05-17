@@ -7,7 +7,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class Job extends Model
 {
-    /** @use HasFactory<\Database\Factories\JobFactory> */
     use HasFactory;
     protected $fillable = ['position', 'description', 'salary'];
 }
