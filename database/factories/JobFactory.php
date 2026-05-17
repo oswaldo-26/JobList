@@ -17,7 +17,7 @@ class JobFactory extends Factory
     public function definition(): array
     {
         return [
-            'title' => ucwords(fake()->words(fake()->numberBetween(2, 3), true)),
+            'title' => fake()->jobTitle(),
             'salary' => fake()->numberBetween(30000, 100000),
             'description' => fake()->paragraph(),
         ];
