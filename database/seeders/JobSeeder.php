@@ -7,12 +7,8 @@ use App\Models\Job;
 
 class JobSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
     public function run(): void
     {
-        
         Job::factory(50)->create();
     }
 }
